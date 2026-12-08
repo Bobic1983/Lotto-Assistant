@@ -85,9 +85,17 @@ Wenn es in einem dieser Browser hakt, freue ich mich über eine kurze Nachricht 
   - Zahlen, die du nicht willst, schließt du einfach aus.
   - Aus dem Pool erzeugt er auf Knopfdruck die Reihen für alle Felder. Dafür gibt es verschiedene Methoden, zum Beispiel reiner Zufall, ausgewogen oder ohne typische Muster.
   - Danach füllt er den Schein automatisch Feld für Feld aus, auch die Superzahl. Das Tempo kannst du wählen.
-- **TOTO 13er** in allen 10 Ländern mit Online-TOTO: Tipps und Systeme erstellen. Die Ergebnisse der 1. bis 3. Liga holt er sich selbst.
-- **Eurojackpot** in allen 16 Bundesländern: mehrere Felder auf einmal ausfüllen.
-- **Kontrolle**: Mit einem Klick auf das Symbol oben im Browser siehst du deine gespeicherten Scheine und deine Treffer.
+- **TOTO 13er** in allen 10 Ländern mit Online-TOTO:
+  - Für jedes der 13 Spiele tippst du 1, 0 oder 2. Bei unsicheren Spielen wählst du zwei oder alle drei Ausgänge, bei sicheren nur einen.
+  - Du wählst, was mindestens drin sein soll: 10, 11 oder 12 Richtige, falls deine festen Tipps stimmen.
+  - Der Assistant baut daraus ein System mit möglichst wenigen Reihen, das genau das schafft. Mit "Garantie prüfen" kannst du es nachrechnen lassen.
+  - Danach füllt er die Reihen automatisch auf dem Schein aus.
+- **Eurojackpot** in allen 16 Bundesländern:
+  - Du legst fest, wie viele Hauptzahlen (aus 1 bis 50) und Eurozahlen (aus 1 bis 12) in deinen Pool sollen. Der Assistant stellt beide Pools zusammen, oder du trägst deine eigenen Zahlen ein.
+  - Aus den Pools erzeugt er die Reihen für alle Felder. Wie viele Felder dein Schein hat, erkennt er je nach Bundesland selbst.
+  - Es gibt sechs Methoden, zum Beispiel Zufall, ausgewogen, ohne typische Muster oder ein verkleinertes System.
+  - Danach füllt er den Schein automatisch Feld für Feld aus.
+- **Kontrolle**: Mit "Schein speichern" merkt sich der Assistant deinen Schein. Nach der Ziehung klickst du oben im Browser auf das Symbol, trägst die gezogenen Zahlen ein und siehst sofort deine Treffer und Gewinnklassen. Bei TOTO holt er die Ergebnisse der 1. bis 3. Liga selbst, die übrigen Spiele klickst du an. Im Verlauf behältst du Einsatz und Gewinn im Blick.
 
 ## Wichtig
 
