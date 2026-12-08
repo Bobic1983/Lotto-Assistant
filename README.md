@@ -50,6 +50,10 @@ Die Installation dauert etwa zwei Minuten.
 5. Auf **Entpackte Erweiterung laden** klicken und den Ordner aus Schritt 2 auswählen.
 6. Fertig. Damit du das Symbol immer siehst, oben rechts auf das Puzzle-Symbol klicken und den Lotto Assistant anheften.
 
+So sieht es danach aus. Rechts oben ist der Entwicklermodus an, links oben ist der Knopf **Entpackte Erweiterung laden**, und der Lotto Assistant steht in der Liste:
+
+![Erweiterungsseite in Chrome mit Entwicklermodus](bilder/chrome.png)
+
 Wenn du jetzt eine Lotto-Seite deines Bundeslands öffnest, erscheint das Panel rechts oben auf der Seite.
 
 ### Gut zu wissen
