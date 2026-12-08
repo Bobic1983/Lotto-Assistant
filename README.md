@@ -80,7 +80,11 @@ Wenn es in einem dieser Browser hakt, freue ich mich über eine kurze Nachricht 
 
 ## Was der Assistant kann
 
-- **Lotto 6aus49** in allen 16 Bundesländern: Zahlen nach verschiedenen Methoden erzeugen und auf den Schein übertragen.
+- **Lotto 6aus49** in allen 16 Bundesländern:
+  - Du legst fest, aus wie vielen Zahlen dein Pool bestehen soll, von 6 bis 49. Der Assistant stellt ihn zusammen, oder du trägst deine eigenen Lieblingszahlen ein.
+  - Zahlen, die du nicht willst, schließt du einfach aus.
+  - Aus dem Pool erzeugt er auf Knopfdruck die Reihen für alle Felder. Dafür gibt es verschiedene Methoden, zum Beispiel reiner Zufall, ausgewogen oder ohne typische Muster.
+  - Danach füllt er den Schein automatisch Feld für Feld aus, auch die Superzahl. Das Tempo kannst du wählen.
 - **TOTO 13er** in allen 10 Ländern mit Online-TOTO: Tipps und Systeme erstellen. Die Ergebnisse der 1. bis 3. Liga holt er sich selbst.
 - **Eurojackpot** in allen 16 Bundesländern: mehrere Felder auf einmal ausfüllen.
 - **Kontrolle**: Mit einem Klick auf das Symbol oben im Browser siehst du deine gespeicherten Scheine und deine Treffer.
